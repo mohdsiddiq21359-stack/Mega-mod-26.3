@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "megamod",
+  "version": "${version}",
+  "name": "Mega Cosmic Overhaul",
+  "description": "Cosmic netherite armor, survival elytra flight, universal foods, 1M attributes and enchantments.",
+  "authors": [
+    "MegaMod"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.megamod.MegaMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
